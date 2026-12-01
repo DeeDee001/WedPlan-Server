@@ -7,7 +7,7 @@ WedPlan is a role-based wedding planning platform where customers can discover a
 
 - **Client Repository**: [https://github.com/DeeDee001/WedPlan-Client](https://github.com/DeeDee001/WedPlan-Client)
 - **Server Repository**: [https://github.com/DeeDee001/WedPlan-Server](https://github.com/DeeDee001/WedPlan-Server)
-- **Live Deployment**: Coming soon / Deployment URL
+- **Live Deployment**: https://wedplan-client001.vercel.app
 
 ---
 
